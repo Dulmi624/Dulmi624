@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Dulmi Madushika
 
-### Information Technology Undergraduate | UI/UX Designer | Frontend Developer
+### Information Technology Undergraduate 
 
 </div>
 
